@@ -86,7 +86,7 @@ namespace _23_RU_RaadSpel
                                 else
                                 {
                                     //	Stap 10: Zeg proficiat + stop lus
-                                    Console.WriteLine($"\nYay, je hebt het getal geraden in {(_aantalKansen+1-i).ToString()} keren");
+                                    Console.WriteLine($"Yay, je hebt het getal geraden in {(_aantalKansen+1-i).ToString()} keren");
                                     Console.WriteLine("Ga alsjeblieft nu iets nuttig doen met je leven");
                                     gevonden = true;
 
