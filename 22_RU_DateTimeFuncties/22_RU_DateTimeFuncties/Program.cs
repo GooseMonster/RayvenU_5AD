@@ -22,6 +22,7 @@ namespace _22_RU_DateTimeFuncties
 
             // Stap 1: neem de datum van vandaag + toon op het scherm
             _datum = DateTime.Now;
+
             Console.WriteLine($"De datum en tijd van vandaag: {_datum.ToString()}\n");
 
             // Neem enkel de datum zonder de tijd
