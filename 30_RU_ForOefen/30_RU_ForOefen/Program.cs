@@ -47,7 +47,7 @@ namespace _30_RU_ForOefen
                         //Stap 5: Als het getal kleiner is dan 1 of groter dan 10: toon een foutmelding en keer terug naar het menu.
                         if (_geheelGetal < 1 || _geheelGetal > 10)
                         {
-
+                            // Foutmelding
                         }
                         else
                         {
